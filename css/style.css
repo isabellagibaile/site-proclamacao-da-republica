@@ -1,0 +1,108 @@
+/* Paleta oficial */
+:root{
+  --verde: rgb(0,148,64);
+  --amarelo: rgb(255,203,0);
+  --vermelho: rgb(211,50,55);
+  --branco: rgb(255,255,255);
+  --azul: rgb(0,39,118);
+}
+
+/* Reset & base */
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:'Open Sans', Arial, sans-serif;
+  line-height:1.6;
+  color:#333;
+  background:#f4f4f4;
+}
+h1,h2,h3,h4{font-family:'Merriweather', Georgia, serif;margin-bottom:1rem}
+.container{max-width:1200px;margin:0 auto;padding:0 20px}
+
+/* Header */
+header{
+  background: linear-gradient(135deg, var(--verde) 0%, var(--amarelo) 100%);
+  color:#fff;text-align:center;padding:2rem 0;
+  box-shadow:0 2px 5px rgba(0,0,0,.1)
+}
+.subtitle{font-size:1.2rem;font-style:italic}
+
+/* Nav */
+nav{background:var(--azul);position:sticky;top:0;z-index:100;box-shadow:0 2px 5px rgba(0,0,0,.2)}
+.menu{list-style:none;display:flex;justify-content:center;flex-wrap:wrap}
+.menu a{display:block;color:#fff;text-decoration:none;padding:1rem 1.5rem;transition:.3s}
+.menu a:hover,.menu a.active{background:var(--vermelho)}
+
+/* Hero */
+.hero{color:#fff;text-align:center}
+.hero--img{
+  background: linear-gradient(rgba(0,39,118,.6), rgba(0,39,118,.6)), url('../imagens/deodoro.jpg') center/cover no-repeat;
+}
+.hero .hero-overlay{padding:8rem 0}
+.hero h2{font-size:3rem;margin-bottom:1rem}
+.hero-text{font-size:1.5rem}
+
+/* Seções */
+section{padding:3rem 0}
+.introducao{background:var(--branco)}
+.introducao h2,.cards-navegacao h2,.timeline-preview h2,.galeria h2,.contato h2{
+  color:var(--azul);text-align:center;margin-bottom:2rem
+}
+.introducao p{margin-bottom:1.5rem;text-align:justify;font-size:1.1rem}
+.fig-center{margin:1.5rem auto;max-width:900px;text-align:center}
+.fig-center img{width:100%;border-radius:8px;border:3px solid var(--amarelo)}
+.fig-center figcaption{font-size:.95rem;color:#444;margin-top:.5rem}
+
+/* Cards */
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2rem}
+.card{background:var(--branco);padding:2rem;border-radius:8px;box-shadow:0 4px 6px rgba(0,0,0,.1);text-align:center;transition:.3s}
+.card:hover{transform:translateY(-5px);box-shadow:0 6px 12px rgba(0,0,0,.15)}
+.card img{width:100%;border-radius:8px;margin-bottom:1rem}
+.card figcaption{font-size:.9rem;color:#555}
+
+/* Linha do tempo */
+.timeline{position:relative;max-width:900px;margin:0 auto}
+.timeline::before{content:'';position:absolute;left:50%;transform:translateX(-50%);width:4px;height:100%;background:var(--verde)}
+.timeline-item{display:flex;justify-content:space-between;align-items:center;margin-bottom:3rem}
+.timeline-item:nth-child(odd){flex-direction:row}
+.timeline-item:nth-child(even){flex-direction:row-reverse}
+.timeline-year{flex:0 0 100px;background:var(--vermelho);color:#fff;padding:1rem;text-align:center;border-radius:8px;font-weight:700;font-size:1.1rem;box-shadow:0 2px 4px rgba(0,0,0,.2)}
+.timeline-content{flex:0 0 calc(50% - 80px);background:#f9f9f9;padding:1.5rem;border-radius:8px;box-shadow:0 2px 4px rgba(0,0,0,.1)}
+.timeline-content h4{color:var(--azul);margin-bottom:.5rem}
+
+/* Documentos */
+.documentos{list-style:none;margin:1rem 0}
+.documentos li{margin:1rem 0}
+.documentos a{color:var(--azul);font-weight:700;text-decoration:none}
+.documentos a:hover{color:var(--vermelho)}
+.doc-nota{color:#555;margin:.25rem 0 0 0}
+
+/* Galeria */
+.galeria-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2rem}
+.galeria-grid img{width:100%;border-radius:8px;border:3px solid var(--amarelo)}
+.galeria-grid figcaption{margin-top:.5rem;font-size:.9rem;text-align:justify;color:#444}
+
+/* Contato */
+form{display:flex;flex-direction:column;gap:1rem;background:rgba(0,148,64,.05);padding:1rem;border-radius:8px;max-width:600px;margin:0 auto}
+input,textarea{padding:.7rem;border:1px solid #ccc;border-radius:5px}
+button{background:var(--vermelho);color:#fff;border:none;padding:.8rem;border-radius:5px;font-weight:700;cursor:pointer}
+button:hover{background:var(--amarelo);color:#111}
+.contatos-extras{margin-top:1rem;color:#444}
+
+/* Listas */
+.lista{margin:1rem 0 0 1.2rem}
+.lista li{margin:.4rem 0}
+
+/* Rodapé */
+footer{background:var(--azul);color:#fff;text-align:center;padding:2rem 0;margin-top:3rem}
+footer p{margin:.5rem 0}
+
+/* Responsividade */
+@media (max-width:768px){
+  .hero h2{font-size:2rem}
+  .hero-text{font-size:1.2rem}
+  .timeline::before{left:20px;transform:none}
+  .timeline-item{flex-direction:column !important;align-items:flex-start;padding-left:50px}
+  .timeline-year{margin-bottom:1rem}
+  .timeline-content{flex:1;width:100%}
+  .cards-grid{grid-template-columns:1fr}
+}
