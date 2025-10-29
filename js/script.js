@@ -99,3 +99,41 @@ document.addEventListener('DOMContentLoaded', () => {
   targets.forEach(target => observer.observe(target));
 });
 
+function toggleTexto(id) {
+  const el = document.getElementById(id);
+  el.style.display = (el.style.display === 'block') ? 'none' : 'block';
+}
+// =====================
+// GALERIA INTERATIVA
+// =====================
+document.addEventListener("DOMContentLoaded", () => {
+  const modal = document.getElementById("modalGaleria");
+  const modalImg = document.getElementById("imgAmpliada");
+  const descricao = document.getElementById("descricao");
+  const fechar = document.getElementById("fecharModal");
+
+  // Seleciona todas as imagens da galeria
+  const imagens = document.querySelectorAll(".galeria-grid figure");
+
+  imagens.forEach((item) => {
+    item.addEventListener("click", () => {
+      const img = item.querySelector("img");
+      const caption = item.querySelector("figcaption");
+
+      modal.style.display = "block";
+      modalImg.src = img.src;
+      descricao.innerHTML = caption.innerHTML;
+    });
+  });
+
+  // Fechar modal ao clicar no "X"
+  fechar.addEventListener("click", () => {
+    modal.style.display = "none";
+  });
+
+  // Fechar modal ao clicar fora da imagem
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) modal.style.display = "none";
+  });
+});
+

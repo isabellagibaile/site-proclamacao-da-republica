@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Documentos — Proclamação da República</title>
-<link rel="stylesheet" href="../css/style.css"/>
-<script src="../js/script.js" defer></script>
+  <link rel="stylesheet" href="../css/style.css" />
+  <script src="../js/script.js" defer></script>
 </head>
 <body>
   <header>
@@ -21,36 +21,61 @@
         <li><a href="index.html">Início</a></li>
         <li><a href="historia.html">História</a></li>
         <li><a href="personagens.html">Personagens</a></li>
-        <li><a href="documentos.html">Documentos</a></li>
+        <li><a href="documentos.html" class="active">Documentos</a></li>
         <li><a href="galeria.html">Galeria</a></li>
-        <li><a href="contato.html">Contato</a></li>
       </ul>
     </div>
   </nav>
 
   <main>
-    <section class="introducao">
+    <section class="documentos-galeria">
       <div class="container">
+        <h2 class="titulo-documentos">Veja abaixo os Documentos Históricos</h2>
         <p>Os documentos oficiais e políticos do período ajudam a compreender as ideias que moldaram o nascimento da República e os valores que inspiraram seus líderes.</p>
-        <ul class="documentos">
-          <li>
-            <a href="docs/manifesto-1870.pdf" target="_blank">📜 Manifesto Republicano (1870)</a>
-            <p class="doc-nota">Publicado no <em>Diário do Rio de Janeiro</em> por membros do Partido Republicano, apresentou princípios do novo regime e críticas ao poder imperial.</p>
-          </li>
-          <li>
-            <a href="docs/proclamacao-1889.pdf" target="_blank">📜 Proclamação da República (1889)</a>
-            <p class="doc-nota">Proclamação oficial lida por Deodoro da Fonseca no Campo de Santana, anunciando o fim da monarquia e o governo provisório.</p>
-          </li>
-        </ul>
-        <p><strong>Recursos adicionais:</strong> Visualização em alta resolução e versões comentadas em linguagem contemporânea.</p>
       </div>
     </section>
+
+<div class="documento-card">
+  <h3>Manifesto Republicano (1870)</h3>
+  <a href="../imagens/manifesto-1870.jpg" target="_blank">
+    <img src="../imagens/manifesto-1870.jpg" alt="Manifesto Republicano de 1870">
+  </a>
+  <p>Publicado no <em>Diário do Rio de Janeiro</em>, apresentou os princípios do novo regime e críticas ao poder imperial.</p>
+
+  <a href="https://doutormiguelvieiraferreira.org/wp-content/uploads/2022/11/1889.12.10-Manif-Republ-Word.pdf"
+     target="_blank"
+     class="btn-leia">
+     📘 Leia o documento completo! (PDF)
+  </a>
+</div>
+    </section>
+
+    <!-- 🏛️ Proclamação da República -->
+    <section class="documento-section">
+      <div class="container documento-card">
+        <h3>Proclamação da República (1889)</h3>
+        <a href="../imagens/proclamacao-1889.jpg" target="_blank">
+          <img src="../imagens/proclamacao-1889.jpg" alt="Proclamação da República de 1889" />
+        </a>
+        <p>Capa do Diário Popular do dia 16 de novembro de 1889 noticiando a proclamação da República.</p>
+
+      <a href="https://cpdoc.fgv.br/sites/default/files/verbetes/primeira-republica/PROCLAMA%C3%87%C3%83O%20DA%20REP%C3%9ABLICA.pdf" 
+        target="_blank" 
+        class="btn-leia">
+        📘 Leia sobre esse dia! (PDF)
+      </a>
+      </div>
+    </section>
+
   </main>
 
-  <footer>
-    <div class="container">
-      <p>&copy; 2025 Proclamação da República — Site educativo</p>
-    </div>
-  </footer>
+<footer>
+  <div class="container">
+    <p>&copy; 2025 Proclamação da República — Um Novo Capítulo para o Brasil</p>
+    <p>Site educativo desenvolvido para fins acadêmicos</p>
+    <a href="contato.html" class="btn-contato">Entre em Contato</a>
+  </div>
+</footer>
+
 </body>
 </html>

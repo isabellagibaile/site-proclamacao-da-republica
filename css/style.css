@@ -804,3 +804,288 @@ textarea:focus-visible {
   background-color: #007a33;
   transform: translateY(-5px);
 }
+.titulo-documentos {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #002761;
+  margin-bottom: 40px;
+  margin-top: 20px;
+  font-weight: 700;
+  border-bottom: 3px solid #009640;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+.btn-leia {
+  background-color: #009640;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: 700;
+  transition: background-color .3s ease, transform .2s ease;
+}
+.btn-leia:hover { background-color: #007f34; transform: translateY(-1px); }
+
+.texto-traduzido {
+  display: none;
+  background: #f8f8f8;
+  border-left: 4px solid #009640;
+  padding: 16px 18px;
+  margin-top: 14px;
+  border-radius: 8px;
+  line-height: 1.6;
+  color: #222;
+}
+.texto-traduzido h4 { margin: 0 0 8px; color: #002761; }
+.texto-traduzido h5 { margin: 14px 0 6px; color: #0b3d91; }
+.texto-traduzido blockquote {
+  margin: 10px 0;
+  padding: 10px 12px;
+  background: #fff;
+  border-left: 4px solid #0b3d91;
+  border-radius: 6px;
+}
+.btn-leia {
+  display: inline-block;
+  background-color: #009640;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background-color 0.3s;
+  margin-top: 15px; /* ✅ espaçamento entre o texto e o botão */
+  margin-bottom: 25px; /* ✅ respiro antes do próximo título ou bloco */
+}
+/* ==== SEÇÃO DE DOCUMENTOS ==== */
+.documento-card {
+  text-align: center;          /* Centraliza tudo dentro do card */
+  margin: 40px auto;
+  max-width: 800px;            /* Limita a largura máxima da seção */
+}
+
+.documento-card h3 {
+  text-align: center;
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.documento-card img {
+  display: block;
+  margin: 0 auto 15px auto;    /* Centraliza a imagem */
+  width: 90%;                  /* Reduz o tamanho da imagem */
+  max-width: 700px;            /* Impede que fique muito grande */
+  height: auto;                /* Mantém proporção */
+  border-radius: 8px;          /* Deixa cantos mais suaves */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Sombra leve */
+}
+
+.documento-card p {
+  font-size: 1rem;
+  color: #333;
+  text-align: justify;
+  margin-bottom: 20px;
+}
+
+.btn-leia {
+  display: inline-block;
+  background-color: #009640;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background-color 0.3s;
+  margin-top: 10px;
+}
+
+.btn-leia:hover {
+  background-color: #007a33;
+}
+/* ============================
+   🖼️ GALERIA - ESTILO DE CARD
+============================ */
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  justify-content: center;
+  align-items: start;
+  padding: 40px 0;
+}
+
+.galeria figure {
+  background-color: #009640; /* Verde padrão */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.galeria figure:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.galeria img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-bottom: 3px solid #ffd700; /* Linha dourada entre imagem e texto */
+}
+
+.galeria figcaption {
+  padding: 20px 15px;
+  color: #fff;
+  text-align: center;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.galeria figcaption strong {
+  display: block;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .galeria img {
+    height: 260px;
+  }
+}
+
+@media (max-width: 480px) {
+  .galeria img {
+    height: 220px;
+  }
+}
+/* ===============================
+   GALERIA INTERATIVA COM ZOOM
+=============================== */
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.galeria figure {
+  background: #009640;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.galeria figure:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.galeria img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-bottom: 3px solid #ffd700;
+}
+
+.galeria figcaption {
+  padding: 15px;
+  color: #fff;
+  font-size: 0.95rem;
+  text-align: center;
+}
+/* Padronização de tamanho dos cards da galeria */
+.galeria-grid figure {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #009640;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  height: 480px; /* altura fixa padronizada */
+}
+
+.galeria-grid figure:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.galeria-grid img {
+  width: 100%;
+  height: 250px; /* mantém o mesmo tamanho da imagem */
+  object-fit: cover;
+  border-bottom: 3px solid #ffd700;
+}
+
+.galeria-grid figcaption {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 15px;
+  color: #fff;
+  font-size: 0.95rem;
+  text-align: center;
+  line-height: 1.4;
+}
+
+
+/* Modal (Zoom Ampliado) */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  padding-top: 60px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.9);
+}
+
+.modal-img {
+  display: block;
+  margin: auto;
+  max-width: 80%;
+  max-height: 70vh;
+  border: 4px solid #ffd700;
+  border-radius: 10px;
+}
+
+#descricao {
+  color: white;
+  text-align: center;
+  font-size: 1rem;
+  padding: 15px;
+  max-width: 70%;
+  margin: 20px auto;
+}
+
+.fechar {
+  position: absolute;
+  top: 20px;
+  right: 35px;
+  color: #fff;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 10000;
+  transition: color 0.3s ease;
+}
+
+.fechar:hover {
+  color: #ffd700;
+}
+
+
+   
